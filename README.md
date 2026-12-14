@@ -121,7 +121,7 @@ at your option. Unless you explicitly state otherwise, any contribution intentio
 
 | Component | Owner | Terms |
 |---|---|---|
-| Source code in this repository | its contributors | MIT or Apache-2.0, see above |
+| Source code in this repository | its contributors | MIT  |
 | Gothic II game data (models, textures, sounds, music, worlds, scripts, text) | the rights holders of the Gothic series | proprietary. **Not included.** You need your own legal copy. |
 | Names "Gothic", "Gothic II", "Piranha Bytes" and related logos | their respective owners | trademarks of their owners. This project is **unofficial and not affiliated with or endorsed by** them. |
 | Mods | their respective authors | each mod keeps its own license. Mods are **not included and not modified** by this project. |
