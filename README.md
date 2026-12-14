@@ -39,7 +39,6 @@
 | Plugin system (Union replacement) | planned |
 | Mod compatibility test suite | planned |
 
-The full roadmap (phases 0 to 12, acceptance criteria and test strategy) lives in [`docs/`](docs/). Update this table as work progresses.
 
 ---
 
