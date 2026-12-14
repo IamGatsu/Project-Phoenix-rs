@@ -1,4 +1,5 @@
-# Project Phoenix-rs
+<img width="1754" height="195" alt="Project-Phoenix-rs-logo" src="https://github.com/user-attachments/assets/53974e69-6a2f-47aa-8dfd-0adab86b667b" />
+
 
 > A from-scratch reimplementation of the Gothic II engine (ZenGin) in Rust, with a DirectX 12 renderer and a modern plugin system.
 
