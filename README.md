@@ -31,9 +31,9 @@
 
 | Area | State |
 |---|---|
-| File formats (VDF, ZEN, meshes, models, textures, fonts) | planned |
-| Daedalus script VM | planned |
-| World, physics, AI, combat | planned |
+| File formats (VDF, ZEN, meshes, models, textures, fonts) | done |
+| Daedalus script VM | done |
+| World, physics, AI, combat | in work |
 | DirectX 12 renderer | planned |
 | Ikarus / LeGo compatibility layer | planned |
 | Plugin system (Union replacement) | planned |
