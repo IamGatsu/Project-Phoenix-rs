@@ -33,8 +33,8 @@
 |---|---|
 | File formats (VDF, ZEN, meshes, models, textures, fonts) | done |
 | Daedalus script VM | done |
-| World, physics, AI, combat | in work |
-| DirectX 12 renderer | planned |
+| World, physics, AI, combat | done |
+| DirectX 12 renderer | in work |
 | Ikarus / LeGo compatibility layer | planned |
 | Plugin system (Union replacement) | planned |
 | Mod compatibility test suite | planned |
